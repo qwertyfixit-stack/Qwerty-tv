@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updated": "2026-12-26",
+  "note": "Lista spam QWERTY: numeri segnalati pubblicamente (report Clever Dialer, giugno 2026) e dalle segnalazioni degli utenti QWERTY. NON e la lista di Google: quella e proprietaria.",
+  "numbers": [
+    {"number": "+4940655801583", "name": "Falsa indagine sanitaria (Amburgo)", "category": "Spam"},
+    {"number": "+4940299961730", "name": "Finti servizi municipali (Amburgo)", "category": "Spam"},
+    {"number": "+4921195589346", "name": "Finti richiami privacy (Düsseldorf)", "category": "Spam"},
+    {"number": "+4921195588724", "name": "Call center segnalato (Düsseldorf)", "category": "Spam"},
+    {"number": "+4921195589348", "name": "Finte disdette giochi a premio (Düsseldorf)", "category": "Spam"},
+    {"number": "+4921195588733", "name": "Finti operatori bancari (Düsseldorf)", "category": "Spam"},
+    {"number": "+4921195588727", "name": "Falsi concorsi (Düsseldorf)", "category": "Spam"},
+    {"number": "+4921195589292", "name": "Finte cancellazioni lotterie (Düsseldorf)", "category": "Spam"},
+    {"number": "+4921195588725", "name": "Phishing dati personali (Düsseldorf)", "category": "Spam"},
+    {"number": "+441615647042", "name": "Falso ufficio sanitario (Manchester)", "category": "Spam"}
+  ]
+}
