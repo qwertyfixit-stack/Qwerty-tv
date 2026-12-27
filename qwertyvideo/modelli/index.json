@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "templates": [
   {
    "id": "negozio",
@@ -16,7 +16,8 @@
     "fade": true,
     "photoDurMs": 2500,
     "primaDopo": false
-   }
+   },
+   "video": "negozio.mp4"
   },
   {
    "id": "prodotto",
@@ -33,7 +34,8 @@
     "fade": false,
     "photoDurMs": 2000,
     "primaDopo": false
-   }
+   },
+   "video": "prodotto.mp4"
   },
   {
    "id": "primadopo",
@@ -50,7 +52,8 @@
     "fade": true,
     "photoDurMs": 3000,
     "primaDopo": true
-   }
+   },
+   "video": "primadopo.mp4"
   },
   {
    "id": "saluti",
@@ -66,6 +69,223 @@
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 3000,
+    "primaDopo": false
+   },
+   "video": "saluti.mp4"
+  },
+  {
+   "id": "il-mio-anno",
+   "name": "Il mio anno",
+   "category": "Ricordi",
+   "desc": "Il riassunto dell'anno: i momenti più belli in fila, musica dolce e dissolvenze morbide.",
+   "preview": "il-mio-anno.jpg",
+   "video": "il-mio-anno.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 0,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 2200,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "anno-in-12-foto",
+   "name": "Un anno in 12 foto",
+   "category": "Ricordi",
+   "desc": "Una foto per ogni mese: l'anno intero in un video dolce e ordinato.",
+   "preview": "anno-in-12-foto.jpg",
+   "video": "anno-in-12-foto.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 0,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 1800,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "pioggia-di-foto",
+   "name": "Pioggia di foto",
+   "category": "Per te",
+   "desc": "Tante foto velocissime a tempo di musica: l'effetto «valanga di ricordi».",
+   "preview": "pioggia-di-foto.jpg",
+   "video": "pioggia-di-foto.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "energia",
+    "titlePos": 2,
+    "titleSize": 2,
+    "fade": false,
+    "photoDurMs": 900,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "festa-compleanno",
+   "name": "Festa di compleanno",
+   "category": "Compleanno",
+   "desc": "Foto della festa a ritmo allegro: palloncini, torta e amici.",
+   "preview": "festa-compleanno.jpg",
+   "video": "festa-compleanno.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "allegra",
+    "titlePos": 1,
+    "titleSize": 2,
+    "fade": false,
+    "photoDurMs": 1500,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "auguri-candeline",
+   "name": "Auguri con candeline",
+   "category": "Compleanno",
+   "desc": "Un augurio caldo e lento, come la luce delle candeline sulla torta.",
+   "preview": "auguri-candeline.jpg",
+   "video": "auguri-candeline.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 1,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 2800,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "stile-a-ritmo",
+   "name": "Stile a ritmo",
+   "category": "Per te",
+   "desc": "Outfit e pose a tempo di musica: tagli secchi e tanta energia.",
+   "preview": "stile-a-ritmo.jpg",
+   "video": "stile-a-ritmo.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "energia",
+    "titlePos": 2,
+    "titleSize": 2,
+    "fade": false,
+    "photoDurMs": 1300,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "griglia-a-tempo",
+   "name": "Griglia a tempo",
+   "category": "Per te",
+   "desc": "Formato quadrato, foto che cambiano a ogni battito: perfetto per i social.",
+   "preview": "griglia-a-tempo.jpg",
+   "video": "griglia-a-tempo.mp4",
+   "def": {
+    "format": 1,
+    "musicKind": 1,
+    "musicId": "energia",
+    "titlePos": 2,
+    "titleSize": 2,
+    "fade": false,
+    "photoDurMs": 1000,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "passeggiata-dorata",
+   "name": "Passeggiata dorata",
+   "category": "Ricordi",
+   "desc": "Ritmo lento e cinematografico, come una passeggiata al tramonto.",
+   "preview": "passeggiata-dorata.jpg",
+   "video": "passeggiata-dorata.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 1,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 3200,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "il-cambiamento",
+   "name": "Il cambiamento",
+   "category": "Prima/Dopo",
+   "desc": "Il prima e il dopo di un cambiamento: l'app scrive «Prima» e «Dopo» da sola.",
+   "preview": "il-cambiamento.jpg",
+   "video": "il-cambiamento.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "allegra",
+    "titlePos": 1,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 2000,
+    "primaDopo": true
+   }
+  },
+  {
+   "id": "vetrina-flash",
+   "name": "Vetrina flash",
+   "category": "Prodotto",
+   "desc": "Il prodotto in primo piano, scatti veloci come un flash fotografico.",
+   "preview": "vetrina-flash.jpg",
+   "video": "vetrina-flash.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "energia",
+    "titlePos": 2,
+    "titleSize": 2,
+    "fade": false,
+    "photoDurMs": 1100,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "appena-aperto",
+   "name": "Appena aperto",
+   "category": "Prodotto",
+   "desc": "L'emozione dell'apertura: pacco, sorpresa e prodotto in pochi secondi.",
+   "preview": "appena-aperto.jpg",
+   "video": "appena-aperto.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "allegra",
+    "titlePos": 0,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 2000,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "ricordi-in-vhs",
+   "name": "Ricordi in VHS",
+   "category": "Ricordi",
+   "desc": "Gusto retrò da vecchia videocamera: ricordi di amici e serate a casa.",
+   "preview": "ricordi-in-vhs.jpg",
+   "video": "ricordi-in-vhs.mp4",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 0,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 2400,
     "primaDopo": false
    }
   }
