@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertydomotica/QwertyDomotica-1.0.apk",
-  "note": "Prima versione: pannello con le tessere della domotica, tessere personali con «＋ Aggiungi», utilizzabile anche come Home del telefono."
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertydomotica/QwertyDomotica-1.1.apk",
+  "note": "Tutte le tue app nei tuoi tre gruppi: Video, Smart home e Router."
 }
