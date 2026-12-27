@@ -1,6 +1,1 @@
-{
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertydomotica/QwertyDomotica-1.2.apk",
-  "note": "Griglia allineata: tutte le tessere uguali. E i Preferiti: tieni premuta una tessera e mettila in alto."
-}
+{"apkUrl":"https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertydomotica/QwertyDomotica-1.3.apk","note":"Ora c'è il pulsante grande ★ Preferiti sotto l'intestazione: ti porta dritto alle cose che ti servono veloci.","versionCode":4,"versionName":"1.3"}
