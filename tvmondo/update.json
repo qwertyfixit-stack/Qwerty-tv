@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "3.20",
-  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/tvmondo/TVMondo-3.20.apk",
-  "notes": "Novità 3.20:\n• Guardando un canale, premendo OK esce la scheda bella con logo, nome del canale e il programma in onda con gli orari.\n• Sulla scheda c'è il pulsante «Palinsesto»: apre tutti i programmi del canale.\n• Il pulsante per trasmettere alla TV ora è un piccolo cerchio elegante.\n• Tolte le scritte tecniche in alto: schermo più pulito."
+  "versionCode": 42,
+  "versionName": "3.21",
+  "apkUrl": "https://muse.ai/files/1197196196806316/1741321264057357/i4zlwr4ta2qv7y0xy1uxzvnu/TVMondo-3.21.apk",
+  "notes": "Novità 3.21:\n• Cambio solo icona: nuova icona dell'app approvata da Christian.\n• Tutto il resto invariato rispetto alla 3.20."
 }
