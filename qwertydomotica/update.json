@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertydomotica/QwertyDomotica-1.1.apk",
-  "note": "Tutte le tue app nei tuoi tre gruppi: Video, Smart home e Router."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertydomotica/QwertyDomotica-1.2.apk",
+  "note": "Griglia allineata: tutte le tessere uguali. E i Preferiti: tieni premuta una tessera e mettila in alto."
 }
