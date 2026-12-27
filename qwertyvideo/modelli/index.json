@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "templates": [
   {
    "id": "negozio",
@@ -9,13 +9,15 @@
    "preview": "negozio.jpg",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "allegra",
+    "musicKind": 3,
+    "musicId": "pop-negozio",
     "titlePos": 0,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 2500,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Pop Negozio",
+    "musicUrl": "musica/pop-negozio.m4a"
    },
    "video": "negozio.mp4"
   },
@@ -27,13 +29,15 @@
    "preview": "prodotto.jpg",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "energia",
+    "musicKind": 3,
+    "musicId": "ritmo-prodotto",
     "titlePos": 2,
     "titleSize": 2,
     "fade": false,
     "photoDurMs": 2000,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Ritmo Prodotto",
+    "musicUrl": "musica/ritmo-prodotto.m4a"
    },
    "video": "prodotto.mp4"
   },
@@ -45,13 +49,15 @@
    "preview": "primadopo.jpg",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "funk-primadopo",
     "titlePos": 1,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 3000,
-    "primaDopo": true
+    "primaDopo": true,
+    "musicName": "Funk Prima/Dopo",
+    "musicUrl": "musica/funk-primadopo.m4a"
    },
    "video": "primadopo.mp4"
   },
@@ -63,13 +69,15 @@
    "preview": "saluti.jpg",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "sole-saluti",
     "titlePos": 1,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 3000,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Sole Saluti",
+    "musicUrl": "musica/sole-saluti.m4a"
    },
    "video": "saluti.mp4"
   },
@@ -82,13 +90,15 @@
    "video": "il-mio-anno.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "piano-anno",
     "titlePos": 0,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 2200,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Piano dell'Anno",
+    "musicUrl": "musica/piano-anno.m4a"
    }
   },
   {
@@ -100,13 +110,15 @@
    "video": "anno-in-12-foto.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "piano-mesi",
     "titlePos": 0,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 1800,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Piano dei Mesi",
+    "musicUrl": "musica/piano-mesi.m4a"
    }
   },
   {
@@ -118,13 +130,15 @@
    "video": "pioggia-di-foto.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "energia",
+    "musicKind": 3,
+    "musicId": "iper-pioggia",
     "titlePos": 2,
     "titleSize": 2,
     "fade": false,
     "photoDurMs": 900,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Iper Pioggia",
+    "musicUrl": "musica/iper-pioggia.m4a"
    }
   },
   {
@@ -136,13 +150,15 @@
    "video": "festa-compleanno.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "allegra",
+    "musicKind": 3,
+    "musicId": "festa-funk",
     "titlePos": 1,
     "titleSize": 2,
     "fade": false,
     "photoDurMs": 1500,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Festa Funk",
+    "musicUrl": "musica/festa-funk.m4a"
    }
   },
   {
@@ -154,13 +170,15 @@
    "video": "auguri-candeline.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "luci-candeline",
     "titlePos": 1,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 2800,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Luci di Candeline",
+    "musicUrl": "musica/luci-candeline.m4a"
    }
   },
   {
@@ -172,13 +190,15 @@
    "video": "stile-a-ritmo.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "energia",
+    "musicKind": 3,
+    "musicId": "jersey-stile",
     "titlePos": 2,
     "titleSize": 2,
     "fade": false,
     "photoDurMs": 1300,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Jersey Stile",
+    "musicUrl": "musica/jersey-stile.m4a"
    }
   },
   {
@@ -190,13 +210,15 @@
    "video": "griglia-a-tempo.mp4",
    "def": {
     "format": 1,
-    "musicKind": 1,
-    "musicId": "energia",
+    "musicKind": 3,
+    "musicId": "phonk-griglia",
     "titlePos": 2,
     "titleSize": 2,
     "fade": false,
     "photoDurMs": 1000,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Phonk Griglia",
+    "musicUrl": "musica/phonk-griglia.m4a"
    }
   },
   {
@@ -208,13 +230,15 @@
    "video": "passeggiata-dorata.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "sole-dorato",
     "titlePos": 1,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 3200,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Sole Dorato",
+    "musicUrl": "musica/sole-dorato.m4a"
    }
   },
   {
@@ -226,13 +250,15 @@
    "video": "il-cambiamento.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "allegra",
+    "musicKind": 3,
+    "musicId": "phonk-cambio",
     "titlePos": 1,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 2000,
-    "primaDopo": true
+    "primaDopo": true,
+    "musicName": "Phonk Cambio",
+    "musicUrl": "musica/phonk-cambio.m4a"
    }
   },
   {
@@ -244,13 +270,15 @@
    "video": "vetrina-flash.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "energia",
+    "musicKind": 3,
+    "musicId": "flash-vetrina",
     "titlePos": 2,
     "titleSize": 2,
     "fade": false,
     "photoDurMs": 1100,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Flash Vetrina",
+    "musicUrl": "musica/flash-vetrina.m4a"
    }
   },
   {
@@ -262,13 +290,15 @@
    "video": "appena-aperto.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "allegra",
+    "musicKind": 3,
+    "musicId": "scarta-apri",
     "titlePos": 0,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 2000,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "Scarta e Apri",
+    "musicUrl": "musica/scarta-apri.m4a"
    }
   },
   {
@@ -280,13 +310,15 @@
    "video": "ricordi-in-vhs.mp4",
    "def": {
     "format": 0,
-    "musicKind": 1,
-    "musicId": "calma",
+    "musicKind": 3,
+    "musicId": "vhs-ricordi",
     "titlePos": 0,
     "titleSize": 2,
     "fade": true,
     "photoDurMs": 2400,
-    "primaDopo": false
+    "primaDopo": false,
+    "musicName": "VHS Ricordi",
+    "musicUrl": "musica/vhs-ricordi.m4a"
    }
   }
  ]
