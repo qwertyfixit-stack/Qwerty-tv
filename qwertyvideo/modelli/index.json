@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "templates": [
+  {
+   "id": "negozio",
+   "name": "Negozio",
+   "category": "Negozio",
+   "desc": "Per il negozio: titolo in alto, musica allegra, foto da 2 secondi e mezzo.",
+   "preview": "negozio.jpg",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "allegra",
+    "titlePos": 0,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 2500,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "prodotto",
+   "name": "Prodotto",
+   "category": "Prodotto",
+   "desc": "Per mostrare una cosa da vendere: titolo in basso, musica con energia, ritmo veloce.",
+   "preview": "prodotto.jpg",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "energia",
+    "titlePos": 2,
+    "titleSize": 2,
+    "fade": false,
+    "photoDurMs": 2000,
+    "primaDopo": false
+   }
+  },
+  {
+   "id": "primadopo",
+   "name": "Prima / Dopo",
+   "category": "Prima/Dopo",
+   "desc": "Prima e dopo un lavoro: l'app scrive «Prima» sulle prime scene e «Dopo» sulle altre.",
+   "preview": "primadopo.jpg",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 1,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 3000,
+    "primaDopo": true
+   }
+  },
+  {
+   "id": "saluti",
+   "name": "Saluti",
+   "category": "Saluti",
+   "desc": "Un saluto o un augurio: titolo al centro, musica calma, ritmo dolce.",
+   "preview": "saluti.jpg",
+   "def": {
+    "format": 0,
+    "musicKind": 1,
+    "musicId": "calma",
+    "titlePos": 1,
+    "titleSize": 2,
+    "fade": true,
+    "photoDurMs": 3000,
+    "primaDopo": false
+   }
+  }
+ ]
+}
