@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "templates": [
   {
    "id": "negozio",
@@ -17,7 +17,8 @@
     "photoDurMs": 2500,
     "primaDopo": false,
     "musicName": "Pop Negozio",
-    "musicUrl": "musica/pop-negozio.m4a"
+    "musicUrl": "musica/pop-negozio.m4a",
+    "motion": "apertura-dolce"
    },
    "video": "negozio.mp4"
   },
@@ -37,7 +38,8 @@
     "photoDurMs": 2000,
     "primaDopo": false,
     "musicName": "Ritmo Prodotto",
-    "musicUrl": "musica/ritmo-prodotto.m4a"
+    "musicUrl": "musica/ritmo-prodotto.m4a",
+    "motion": "punch"
    },
    "video": "prodotto.mp4"
   },
@@ -57,7 +59,8 @@
     "photoDurMs": 3000,
     "primaDopo": true,
     "musicName": "Funk Prima/Dopo",
-    "musicUrl": "musica/funk-primadopo.m4a"
+    "musicUrl": "musica/funk-primadopo.m4a",
+    "motion": "confronto"
    },
    "video": "primadopo.mp4"
   },
@@ -77,7 +80,8 @@
     "photoDurMs": 3000,
     "primaDopo": false,
     "musicName": "Sole Saluti",
-    "musicUrl": "musica/sole-saluti.m4a"
+    "musicUrl": "musica/sole-saluti.m4a",
+    "motion": "respiro"
    },
    "video": "saluti.mp4"
   },
@@ -98,7 +102,8 @@
     "photoDurMs": 2200,
     "primaDopo": false,
     "musicName": "Piano dell'Anno",
-    "musicUrl": "musica/piano-anno.m4a"
+    "musicUrl": "musica/piano-anno.m4a",
+    "motion": "album"
    }
   },
   {
@@ -118,7 +123,8 @@
     "photoDurMs": 1800,
     "primaDopo": false,
     "musicName": "Piano dei Mesi",
-    "musicUrl": "musica/piano-mesi.m4a"
+    "musicUrl": "musica/piano-mesi.m4a",
+    "motion": "calendario"
    }
   },
   {
@@ -138,7 +144,8 @@
     "photoDurMs": 900,
     "primaDopo": false,
     "musicName": "Iper Pioggia",
-    "musicUrl": "musica/iper-pioggia.m4a"
+    "musicUrl": "musica/iper-pioggia.m4a",
+    "motion": "pioggia"
    }
   },
   {
@@ -158,7 +165,8 @@
     "photoDurMs": 1500,
     "primaDopo": false,
     "musicName": "Festa Funk",
-    "musicUrl": "musica/festa-funk.m4a"
+    "musicUrl": "musica/festa-funk.m4a",
+    "motion": "scoppio"
    }
   },
   {
@@ -178,7 +186,8 @@
     "photoDurMs": 2800,
     "primaDopo": false,
     "musicName": "Luci di Candeline",
-    "musicUrl": "musica/luci-candeline.m4a"
+    "musicUrl": "musica/luci-candeline.m4a",
+    "motion": "lume-di-candela"
    }
   },
   {
@@ -198,7 +207,8 @@
     "photoDurMs": 1300,
     "primaDopo": false,
     "musicName": "Jersey Stile",
-    "musicUrl": "musica/jersey-stile.m4a"
+    "musicUrl": "musica/jersey-stile.m4a",
+    "motion": "a-tempo"
    }
   },
   {
@@ -218,7 +228,8 @@
     "photoDurMs": 1000,
     "primaDopo": false,
     "musicName": "Phonk Griglia",
-    "musicUrl": "musica/phonk-griglia.m4a"
+    "musicUrl": "musica/phonk-griglia.m4a",
+    "motion": "mosaico-vivo"
    }
   },
   {
@@ -238,7 +249,8 @@
     "photoDurMs": 3200,
     "primaDopo": false,
     "musicName": "Sole Dorato",
-    "musicUrl": "musica/sole-dorato.m4a"
+    "musicUrl": "musica/sole-dorato.m4a",
+    "motion": "passeggiata"
    }
   },
   {
@@ -258,7 +270,8 @@
     "photoDurMs": 2000,
     "primaDopo": true,
     "musicName": "Phonk Cambio",
-    "musicUrl": "musica/phonk-cambio.m4a"
+    "musicUrl": "musica/phonk-cambio.m4a",
+    "motion": "tendina"
    }
   },
   {
@@ -278,7 +291,8 @@
     "photoDurMs": 1100,
     "primaDopo": false,
     "musicName": "Flash Vetrina",
-    "musicUrl": "musica/flash-vetrina.m4a"
+    "musicUrl": "musica/flash-vetrina.m4a",
+    "motion": "flash"
    }
   },
   {
@@ -298,7 +312,8 @@
     "photoDurMs": 2000,
     "primaDopo": false,
     "musicName": "Scarta e Apri",
-    "musicUrl": "musica/scarta-apri.m4a"
+    "musicUrl": "musica/scarta-apri.m4a",
+    "motion": "sorpresa"
    }
   },
   {
@@ -318,8 +333,169 @@
     "photoDurMs": 2400,
     "primaDopo": false,
     "musicName": "VHS Ricordi",
-    "musicUrl": "musica/vhs-ricordi.m4a"
+    "musicUrl": "musica/vhs-ricordi.m4a",
+    "motion": "vhs"
    }
+  }
+ ],
+ "animations": [
+  {
+   "id": "apertura-dolce",
+   "name": "Apertura dolce",
+   "desc": "La foto si avvicina piano piano, con dolcezza.",
+   "type": "zoom",
+   "da": 1.0,
+   "a": 1.07
+  },
+  {
+   "id": "punch",
+   "name": "Punch",
+   "desc": "Zoom veloce e deciso, come un pugno di energia.",
+   "type": "punch"
+  },
+  {
+   "id": "confronto",
+   "name": "Confronto",
+   "desc": "La foto entra scorrendo da sinistra sopra una copia sfocata.",
+   "type": "slide"
+  },
+  {
+   "id": "respiro",
+   "name": "Respiro",
+   "desc": "La foto si avvicina e si allontana lentamente, come un respiro.",
+   "type": "breathe"
+  },
+  {
+   "id": "album",
+   "name": "Album",
+   "desc": "Foto con cornice bianca, leggermente inclinata, come in un album.",
+   "type": "frame",
+   "rot": -2
+  },
+  {
+   "id": "calendario",
+   "name": "Calendario",
+   "desc": "Griglia di foto con una luce che passa da una casella all'altra.",
+   "type": "grid4"
+  },
+  {
+   "id": "pioggia",
+   "name": "Pioggia",
+   "desc": "La foto cade dall'alto con un piccolo rimbalzo.",
+   "type": "fall"
+  },
+  {
+   "id": "scoppio",
+   "name": "Scoppio",
+   "desc": "Zoom esplosivo e veloce, poi la foto si assesta.",
+   "type": "burst"
+  },
+  {
+   "id": "lume-di-candela",
+   "name": "Lume di candela",
+   "desc": "Luce calda e dorata, come quella delle candeline.",
+   "type": "warm",
+   "intensita": 0.6
+  },
+  {
+   "id": "a-tempo",
+   "name": "A tempo",
+   "desc": "Piccoli zoom a ritmo, come battiti di musica.",
+   "type": "pulse"
+  },
+  {
+   "id": "mosaico-vivo",
+   "name": "Mosaico vivo",
+   "desc": "Griglia di foto con una luce che si sposta da una casella all'altra.",
+   "type": "grid3"
+  },
+  {
+   "id": "passeggiata",
+   "name": "Passeggiata",
+   "desc": "La foto scorre lenta da destra a sinistra, come una passeggiata.",
+   "type": "pan",
+   "dir": -1
+  },
+  {
+   "id": "tendina",
+   "name": "Tendina",
+   "desc": "Una versione più calda della foto si svela da sinistra a destra.",
+   "type": "wipe"
+  },
+  {
+   "id": "flash",
+   "name": "Flash",
+   "desc": "Un lampo bianco veloce tra uno zoom e l'altro, come una foto col flash.",
+   "type": "flash"
+  },
+  {
+   "id": "sorpresa",
+   "name": "Sorpresa",
+   "desc": "La foto parte da vicino e si allontana, svelando tutto.",
+   "type": "zoomout"
+  },
+  {
+   "id": "vhs",
+   "name": "VHS",
+   "desc": "Effetto vecchia videocassetta: colori retrò, righe e data in un angolo.",
+   "type": "vhs"
+  },
+  {
+   "id": "zoom-lento",
+   "name": "Zoom lento",
+   "desc": "Avvicinamento molto lento e leggero.",
+   "type": "zoom",
+   "da": 1.0,
+   "a": 1.05
+  },
+  {
+   "id": "zoom-forte",
+   "name": "Zoom forte",
+   "desc": "Avvicinamento deciso, la foto si ingrandisce parecchio.",
+   "type": "zoom",
+   "da": 1.0,
+   "a": 1.2
+  },
+  {
+   "id": "entrata-destra",
+   "name": "Entrata da destra",
+   "desc": "La foto entra scorrendo da destra.",
+   "type": "slide",
+   "dir": 1
+  },
+  {
+   "id": "entrata-sinistra",
+   "name": "Entrata da sinistra",
+   "desc": "La foto entra scorrendo da sinistra.",
+   "type": "slide",
+   "dir": -1
+  },
+  {
+   "id": "scorrimento-destra",
+   "name": "Scorrimento a destra",
+   "desc": "La foto scorre lenta verso destra.",
+   "type": "pan",
+   "dir": 1
+  },
+  {
+   "id": "cornice-bianca",
+   "name": "Cornice bianca",
+   "desc": "Foto con una bella cornice bianca intorno.",
+   "type": "frame"
+  },
+  {
+   "id": "caldo-tramonto",
+   "name": "Caldo tramonto",
+   "desc": "Luce calda e dorata, come al tramonto.",
+   "type": "warm",
+   "intensita": 1.0
+  },
+  {
+   "id": "lampo-e-zoom",
+   "name": "Lampo e zoom",
+   "desc": "Un lampo bianco e poi la foto si avvicina di colpo.",
+   "type": "flash",
+   "a": 1.15
   }
  ]
 }
