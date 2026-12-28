@@ -1,1 +1,6 @@
-{"apkUrl":"https://muse.ai/files/1197196196806316/1128778223536330/l9chhedyed14cc8cfxdzpmqc/QwertyPassaggio-1.0.apk","note":"QWERTY Passaggio 1.0 — prima versione: passaggio dati da un telefono all'altro (contatti, foto e video, file, app) su collegamento diretto Wi-Fi cifrato, con QR o codice a 6 cifre. Sul telefono nuovo: importa i contatti in rubrica e installa le app ricevute dal riepilogo.","versionCode":1,"versionName":"1.0"}
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "apkUrl": "https://muse.ai/files/1197196196806316/1704101097824797/1nzx4p4d94k0nj5yu7zfv34m/QwertyPass-1.1.apk",
+  "note": "L'app ora si chiama QWERTY Pass. Novità: passa la CARTELLA WhatsApp intera (Media e Databases) e altre cartelle a scelta, rimesse allo stesso posto sul telefono nuovo."
+}
