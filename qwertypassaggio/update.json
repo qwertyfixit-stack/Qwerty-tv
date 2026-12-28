@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "apkUrl": "https://muse.ai/files/1197196196806316/1704101097824797/1nzx4p4d94k0nj5yu7zfv34m/QwertyPass-1.1.apk",
-  "note": "L'app ora si chiama QWERTY Pass. Novità: passa la CARTELLA WhatsApp intera (Media e Databases) e altre cartelle a scelta, rimesse allo stesso posto sul telefono nuovo."
+  "versionCode": 3,
+  "versionName": "1.2",
+  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertypassaggio/QwertyPass-1.2.apk",
+  "note": "Versione 1.2: motore di trasferimento invariato e ricontrollato; corrette le prove su banco (suite host 24/24, trasferimento TLS in loopback superato per davvero) e le parole del LEGGIMI."
 }
