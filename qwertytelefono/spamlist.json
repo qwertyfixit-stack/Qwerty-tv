@@ -1,17 +1,183 @@
 {
-  "version": 1,
-  "updated": "2026-12-26",
-  "note": "Lista spam QWERTY: numeri segnalati pubblicamente (report Clever Dialer, giugno 2026) e dalle segnalazioni degli utenti QWERTY. NON e la lista di Google: quella e proprietaria.",
+  "version": 2,
+  "updated": "2026-12-29",
+  "note": "Lista spam QWERTY, versione 2 (2026-12-29): 31 numeri, ognuno con fonte e giudizio reali. 10 dai report pubblici Clever Dialer (giugno 2026); 19 italiani dalle classifiche pubbliche «più pericolosi / più ricercati» di tellows (blog ufficiale tellows, score 7–9) e dal verdetto tellows letto dall'app per il +39 335 774 6548 (score 8, 311 ricerche); 1 dal verdetto pubblico di chistachiamando (+39 02 7910 2743: «Meglio non rispondere», negative 9 su 9, letto il 2026-12-29); 1 segnalato da un utente QWERTY. tellows e chistachiamando NON offrono lo scarico del loro archivio intero: questa è una selezione piccola e vera, non il loro database. NON è la lista di Google: quella è proprietaria.",
   "numbers": [
-    {"number": "+4940655801583", "name": "Falsa indagine sanitaria (Amburgo)", "category": "Spam"},
-    {"number": "+4940299961730", "name": "Finti servizi municipali (Amburgo)", "category": "Spam"},
-    {"number": "+4921195589346", "name": "Finti richiami privacy (Düsseldorf)", "category": "Spam"},
-    {"number": "+4921195588724", "name": "Call center segnalato (Düsseldorf)", "category": "Spam"},
-    {"number": "+4921195589348", "name": "Finte disdette giochi a premio (Düsseldorf)", "category": "Spam"},
-    {"number": "+4921195588733", "name": "Finti operatori bancari (Düsseldorf)", "category": "Spam"},
-    {"number": "+4921195588727", "name": "Falsi concorsi (Düsseldorf)", "category": "Spam"},
-    {"number": "+4921195589292", "name": "Finte cancellazioni lotterie (Düsseldorf)", "category": "Spam"},
-    {"number": "+4921195588725", "name": "Phishing dati personali (Düsseldorf)", "category": "Spam"},
-    {"number": "+441615647042", "name": "Falso ufficio sanitario (Manchester)", "category": "Spam"}
+    {
+      "number": "+4940655801583",
+      "name": "Falsa indagine sanitaria (Amburgo)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4940299961730",
+      "name": "Finti servizi municipali (Amburgo)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195589346",
+      "name": "Finti richiami privacy (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195588724",
+      "name": "Call center segnalato (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195589348",
+      "name": "Finte disdette giochi a premio (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195588733",
+      "name": "Finti operatori bancari (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195588727",
+      "name": "Falsi concorsi (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195589292",
+      "name": "Finte cancellazioni lotterie (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+4921195588725",
+      "name": "Phishing dati personali (Düsseldorf)",
+      "category": "Spam"
+    },
+    {
+      "number": "+441615647042",
+      "name": "Falso ufficio sanitario (Manchester)",
+      "category": "Spam"
+    },
+    {
+      "number": "+390291974730",
+      "name": "Centralino Sky",
+      "category": "Spam — tellows score 7",
+      "reports": 269
+    },
+    {
+      "number": "+390968289611",
+      "name": "Combinatore telefonico (Infocontact)",
+      "category": "Spam — tellows score 7",
+      "reports": 140
+    },
+    {
+      "number": "+390595961849",
+      "name": "",
+      "category": "Spam — tellows score 8",
+      "reports": 117
+    },
+    {
+      "number": "+390984619998",
+      "name": "",
+      "category": "Spam — tellows score 7",
+      "reports": 18324
+    },
+    {
+      "number": "+390984619995",
+      "name": "",
+      "category": "Spam — tellows score 7",
+      "reports": 5376
+    },
+    {
+      "number": "+390236215511",
+      "name": "Truffa (finta assistenza)",
+      "category": "Spam — tellows score 9",
+      "reports": 991
+    },
+    {
+      "number": "+39085411883",
+      "name": "",
+      "category": "Spam — tellows score 7",
+      "reports": 8343
+    },
+    {
+      "number": "+39089238818",
+      "name": "",
+      "category": "Spam — tellows score 9",
+      "reports": 254
+    },
+    {
+      "number": "+390805041015",
+      "name": "Call center (Bari)",
+      "category": "Spam — tellows score 7",
+      "reports": 4556
+    },
+    {
+      "number": "+393534478720",
+      "name": "Frode telefonica",
+      "category": "Spam — tellows score 8",
+      "reports": 53239
+    },
+    {
+      "number": "+3905211798048",
+      "name": "Depuratore d'acqua (Parma)",
+      "category": "Spam — tellows score 8",
+      "reports": 104320
+    },
+    {
+      "number": "+393792687715",
+      "name": "Truffa telefonica",
+      "category": "Spam — tellows score 9",
+      "reports": 32234
+    },
+    {
+      "number": "+3904218003690",
+      "name": "TIM voce registrata",
+      "category": "Spam — tellows score 8",
+      "reports": 56964
+    },
+    {
+      "number": "+393294565187",
+      "name": "Frode degli investimenti",
+      "category": "Spam — tellows score 9",
+      "reports": 9187
+    },
+    {
+      "number": "+390282811151",
+      "name": "Sky",
+      "category": "Spam — tellows score 8",
+      "reports": 0
+    },
+    {
+      "number": "+393451820925",
+      "name": "Truffa (finto operatore Enel)",
+      "category": "Spam — tellows score 8",
+      "reports": 0
+    },
+    {
+      "number": "+393499214539",
+      "name": "Chiamata registrata (TIM)",
+      "category": "Spam — tellows score 8",
+      "reports": 0
+    },
+    {
+      "number": "+390598375270",
+      "name": "",
+      "category": "Spam — tellows score 7",
+      "reports": 2713
+    },
+    {
+      "number": "+393357746548",
+      "name": "TIM",
+      "category": "Spam — tellows score 8",
+      "reports": 311
+    },
+    {
+      "number": "+390279102743",
+      "name": "",
+      "category": "Spam — chistachiamando: Meglio non rispondere (negative 9 su 9)",
+      "reports": 9
+    },
+    {
+      "number": "+393316111882",
+      "name": "facile.it",
+      "category": "Segnalazione utenti QWERTY",
+      "reports": 1
+    }
   ]
 }
