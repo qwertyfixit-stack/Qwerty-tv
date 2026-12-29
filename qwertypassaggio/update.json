@@ -1,6 +1,1 @@
-{
-  "versionCode": 3,
-  "versionName": "1.2",
-  "apkUrl": "https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertypassaggio/QwertyPass-1.2.apk",
-  "note": "Versione 1.2: motore di trasferimento invariato e ricontrollato; corrette le prove su banco (suite host 24/24, trasferimento TLS in loopback superato per davvero) e le parole del LEGGIMI."
-}
+{"versionCode":3,"versionName":"1.2","apkUrl":"https://raw.githubusercontent.com/qwertyfixit-stack/Qwerty-tv/main/qwertypassaggio/QwertyPass-1.2.apk","note":"QWERTY Pass 1.2\n• Trasferimento tra telefoni ricontrollato e più sicuro.\n• Passa anche l'intera cartella WhatsApp, come prima."}
