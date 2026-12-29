@@ -1,0 +1,19 @@
+# QWERTY Clean — lista delle app note per
+# pubblicità aggressive / comportamenti da adware
+# (segnale (f) della pagina «Protezione app», 1.5).
+# Un package per riga; «#» = commento.
+# Sono app documentate pubblicamente e rimosse da
+# Google Play per le loro pubblicità (frode
+# pubblicitaria e annunci fuori contesto, casi
+# Kochava/BuzzFeed 2018 e rimozione Cheetah Mobile
+# del febbraio 2020; rimozioni DU Apps 2019).
+# QWERTY Clean la scarica a ogni scansione della
+# pagina «Protezione app» e la UNISCE a quella di
+# serie nell'app: questa copia può solo aggiungere
+# nomi, mai toglierli.
+com.cleanmaster.mguard
+com.ksmobile.launcher
+com.dianxinos.dxbs
+com.dianxinos.optimizer.duplay
+com.ijinshan.kbatterydoctor_en
+com.iobit.mobilecare
